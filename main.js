@@ -5,6 +5,8 @@ function calcBMI(){
     const age=document.getElementById("age").value;
     const height=document.getElementById("height").value;
     const weight=document.getElementById("weight").value;
+    const pname=document.getElementById("patname");
+    const page=document.getElementById("patage");
     const value=document.getElementById("resultValue");
     const categ=document.getElementById("resultCategory");
 
@@ -36,6 +38,8 @@ function calcBMI(){
     }
 
     //result.display
+    pname.innerHTML=`The NAME is ${name}`;
+    page.innerHTML=`The AGE is ${age}`;
     value.innerHTML=`The BMI is ${bmi}`;
     categ.innerHTML=`The CATEGORY IS ${category}`
 
