@@ -1,0 +1,28 @@
+*{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body{
+    background-color: #4F5CF3;
+    height:100vh;
+}
+.calculator{
+    box-shadow: 0 10px 15px rgba(0,0,0,0.2), 0 4px 6px rgba(0,0,0,0.1);
+}
+button{
+    border:none;
+    outline:none;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+h2{
+    color:#3387E1;
+}
+input{
+    border:1px solid #ddd;
+}
+input:focus{
+    outline:none;
+    border:1px solid ;
+}
+#btn{
+    background-color: #3E91E9;
+}

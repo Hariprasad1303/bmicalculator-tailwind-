@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BMI Calculatoir css</title>
+
+    <!-- css links -->
+    <link rel="stylesheet" href="./style.css" />
+
+    <!-- Tailwind css -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body class="flex justify-center items-center">
+    <div class="bmi-calculator  bg-white px-8 py-4  h-auto rounded-xl">
+        <h2 class="text-center  font-bold mb-4 text-2xl">BMI calculator</h2>
+        <div class="input-grp my-4">
+            <lable for="name" class="text-xl">Name</lable>
+            <input type="text"  id="name" placeholder="Enter your name" class="p-[0.7rem] block border-1 w-80 mt-[0.5rem] rounded-lg">
+        </div>
+        <div class="input-grp my-4">
+            <lable for="age" class="text-xl">Age</lable>
+            <input type="number"  id="age" placeholder="Enter your age" class="p-[0.7rem] block border-1 w-80 mt-[0.5rem] rounded-lg">
+        </div>
+        <div class="input-grp my-4">
+            <lable for="height" class="text-xl">Height(cm)</lable>
+            <input type="number"  id="height" placeholder="eg.175" class="p-[0.7rem] block border-1 w-80 mt-[0.5rem] rounded-lg">
+        </div>
+        <div class="input-grp my-4">
+            <lable for="weight" class="text-xl">Weight(kg)</lable>
+            <input type="number" id="weight" placeholder="eg.50" class="p-[0.7rem] block border-1 w-80 mt-[0.5rem] rounded-lg">
+        </div>
+        <button onclick="calcBMI()" id="btn" class="text-xl border-1 w-80 p-[1rem] my-4 text-white font-semibold rounded-lg">Calculate BMI</button>
+        <div class="resultcontainer">
+            <div id="resultValue" class="text-xl center mb-2 font-semibold text-red-500"></div>
+            <div id="resultCategory" class="text-xl center mb-2 font-semibold text-red-500"></div>
+        </div>
+    </div>
+  </body>
+  <script src="./main.js">
+  </script>
+</html>
